@@ -5,7 +5,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-vue": "^10.13.0",
     "feed": "^6.0.0",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.2.0",
     "vitepress": "^1.6.4",
     "vue": "^3.5.48"
   },
